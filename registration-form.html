@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <form action="web-app.html">
+        <fieldset>
+            <legend>registration-form</legend>
+            <br>
+            <label>First Name: </label>
+            <input type="text" placeholder="Enter your first name"><br><br>
+            <label>Last Name: </label>
+            <input type="text" placeholder="Enter your last name"><br><br>
+            <label>Date Of Birth: </label>
+            <input type="date"><br><br>
+            <label>Sex: </label><br>
+            <input type="radio" name="gender" id="m">
+            <label for="m"> Male</label><br>
+            <input type="radio" name="gender" id="f">
+            <label for="f"> Female</label><br>
+            <input type="radio" name="gender" id="o">
+            <label for="o"> Others</label><br><br>
+            <label>Email: </label>
+            <input type="email" placeholder="Enter your email address"><br><br>
+            <label>Mobile: </label>
+            <input type="tel" pattern="[0-9]{10}" placeholder="9999999999"><br><br>
+            <label><b>Permanent Address: </b></label><br>
+            <label>House/Plot/Room No:</label>
+            <input type="text">
+            <label>Colony/Street:</label>
+            <input type="text">
+            <label>City:</label>
+            <input type="text"><br>
+            <label>State:</label>
+            <input type="text">
+            <label>Pincode:</label>
+            <input type="number" pattern="[0-9]{6}"><br><br>
+            <label>Select Course: </label>
+            <select>
+                <option value="">Select Course</option>
+                <option value="JFS">Java Full Stack</option>
+                <option value="PFS">Python Full Stack</option>
+                <option value="WFS">Web Full Stack</option>
+            </select><br><br>
+            <label>Upload Profile: </label>
+            <input type="file" title="(jpg, jpeg, png,..) & 1MB"><br><br>
+            <input type="submit" value="Submit">
+            <br><br>
+        </fieldset>
+    </form>
+</body>
+</html>
